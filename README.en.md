@@ -66,5 +66,13 @@ Before building, inspect compiler, include, library and target settings in `make
 
 Private games, clubs, virtual items, payments or similar features may be regulated by gaming, payment, privacy and age laws. Before deployment, verify licensing, third-party assets, account permissions, message security, randomness, game logs, anti-cheat, payments and local law. Illegal use is prohibited.
 
-Contact: Telegram `@xuzongbin001` · Email `ttpoker40@gmail.com` · [GitHub Issues](https://github.com/masterai-top/TexasHoldem-Poker-Mobile-Game-Source-Code/issues)
+
+
+## Contact: 
+
+Telegram `@xuzongbin001`
+
+Email `masterai918@gmail.com`
+
+[GitHub Issues](https://github.com/masterai-top/TexasHoldem-Poker-Mobile-Game-Source-Code/issues)
 

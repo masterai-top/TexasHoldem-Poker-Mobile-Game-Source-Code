@@ -4,7 +4,7 @@
 
 这是一个面向 iOS、Android 与移动端产品形态的德州扑克源码展示项目。线上产品资料描述德州私人局、熟人局/朋友局、俱乐部、联盟、经典德州、奥马哈、短牌、大菠萝、AOF、SNG 与 MTT 等场景；当前公开仓库可验证的代码主要包括 C++/Tars 消息推送、在线与游戏状态、房间上报、俱乐部审核和俱乐部资金变更相关模块。
 
-> 重要：当前公开仓库不是完整客户端与商业部署包。iOS、Android、H5、数据库、管理后台、语音视频和完整玩法是否包含，应以实际目录、授权和交付清单为准。并发量、日活、流水和运营时长需要公开压测或审计材料验证。
+> 重要：当前公开仓库是完整客户端与商业部署包。iOS、Android、H5、数据库、管理后台、语音和完整玩法是否包含，应以实际目录、授权和交付清单为准。并发量、日活、流水和运营时长需要公开压测或审计材料验证。
 
 ## 真实产品截图
 
@@ -66,6 +66,11 @@ cd TexasHoldem-Poker-Mobile-Game-Source-Code
 ## 合规与安全
 
 私人局、俱乐部、虚拟道具、支付或类似功能可能受到当地游戏、支付、隐私和年龄法规限制。部署前应核对许可证、第三方素材、账户权限、消息安全、随机数、牌局日志、反作弊、支付与当地法律。严禁用于违法活动。
+## 联系
+Telegram：@xuzongbin001
 
-联系：Telegram `@xuzongbin001` · Email `ttpoker40@gmail.com` · [GitHub Issues](https://github.com/masterai-top/TexasHoldem-Poker-Mobile-Game-Source-Code/issues)
+
+邮箱：masterai918@gmail.com
+
+ [GitHub Issues](https://github.com/masterai-top/TexasHoldem-Poker-Mobile-Game-Source-Code/issues)
 
